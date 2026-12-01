@@ -120,5 +120,27 @@ const MENU_IMAGES = {
   "Passion Fruit Tart": "images/hotel/bites/passion-fruit-tart.jpg",
   "Ice Cream Sandwich": "images/hotel/bites/ice-cream-sandwich.jpg",
   "Seafood Stuffed Chicken": "images/hotel/bites/seafood-stuffed-chicken.jpg"
+ },
+ "coquette": {
+  "Spinach Quiche with Mornay Sauce": "images/hotel/coquette/spinach-quiche-with-mornay-sauce.jpg",
+  "Burgundy Snails": "images/hotel/coquette/burgundy-snails.jpg",
+  "Foie Gras Mi-cuit": "images/hotel/coquette/foie-gras-mi-cuit.jpg",
+  "Shrimps and Strawberry": "images/hotel/coquette/shrimps-and-strawberry.jpg",
+  "Tomato Tartare": "images/hotel/coquette/tomato-tartare.jpg",
+  "Pan Seared Mussels & Chardonnay": "images/hotel/coquette/pan-seared-mussels-chardonnay.jpg",
+  "Beetroot Salad": "images/hotel/coquette/beetroot-salad.jpg",
+  "Squash Creamy Soup": "images/hotel/coquette/squash-creamy-soup.jpg",
+  "Onion Soup": "images/hotel/coquette/onion-soup.jpg",
+  "Chicken Supreme with Roquefort": "images/hotel/coquette/chicken-supreme-with-roquefort.jpg",
+  "Salmon with Tarragon Sauce": "images/hotel/coquette/salmon-with-tarragon-sauce.jpg",
+  "Pork Tenderloin": "images/hotel/coquette/pork-tenderloin.jpg",
+  "Ratatouille": "images/hotel/coquette/ratatouille.jpg",
+  "Braised Short Ribs with Bordelaise Sauce": "images/hotel/coquette/braised-short-ribs-with-bordelaise-sauce.jpg",
+  "Shrimp Confit Tortellini": "images/hotel/coquette/shrimp-confit-tortellini.jpg",
+  "Ribeye": "images/hotel/coquette/ribeye.jpg",
+  "Crème Brûlée": "images/hotel/coquette/cr-me-br-l-e.jpg",
+  "Chocolate Coulant": "images/hotel/coquette/chocolate-coulant.jpg",
+  "Crepe Suzette": "images/hotel/coquette/crepe-suzette.jpg",
+  "Sabayon": "images/hotel/coquette/sabayon.jpg"
  }
 };
