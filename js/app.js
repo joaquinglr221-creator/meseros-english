@@ -467,7 +467,7 @@ function viewMenu(restId, menuIdx) {
               const foto = (DISH_IMAGES[rest.id] || {})[d.name];
               return `
             <div class="phrase${foto ? " with-photo" : ""}">
-              ${foto ? `<img class="dish-thumb" src="${esc(foto)}" alt="${esc(d.name)}" loading="lazy" data-dish-zoom="${esc(d.name)}" data-dish-es="${esc(d.nameEs || "")}" data-dish-speak="${esc(d.desc ? `${d.name}. ${d.desc}` : d.name)}">` : ""}
+              ${foto ? `<img class="dish-thumb" src="${esc(foto)}" alt="${esc(d.name)}" loading="lazy" data-dish-zoom="${esc(d.name)}" data-dish-es="${esc(d.nameEs || "")}">` : ""}
               <div class="dish-text">
                 <p class="en">${esc(d.name)}</p>
                 ${d.desc ? `<p class="desc">${esc(d.desc)}</p>` : ""}
@@ -1014,7 +1014,7 @@ document.addEventListener("click", (e) => {
     box.innerHTML = `<img src="${esc(dishZoom.getAttribute("src"))}" alt=""><p>🇺🇸 ${esc(dishZoom.dataset.dishZoom)}</p>${dishZoom.dataset.dishEs ? `<p class="es">${esc(dishZoom.dataset.dishEs)}</p>` : ""}`;
     box.onclick = () => box.remove();
     document.body.appendChild(box);
-    speak(dishZoom.dataset.dishSpeak || dishZoom.dataset.dishZoom); // mismo audio grabado que el botón 🔊 del platillo
+    speak(dishZoom.dataset.dishZoom); // solo el nombre del platillo (grabado por scripts/generar_audios.py)
     return;
   }
 
