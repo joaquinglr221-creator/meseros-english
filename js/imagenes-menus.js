@@ -177,5 +177,29 @@ const MENU_IMAGES = {
   "Banana Crepe": "images/hotel/silk-city/banana-crepe.jpg",
   "Passion Fruit & Mango Cream": "images/hotel/silk-city/passion-fruit-mango-cream.jpg",
   "\"Singapore\" Beef Rendang": "images/hotel/silk-city/singapore-beef-rendang.jpg"
+ },
+ "spumante": {
+  "Buffalo Caprese": "images/hotel/spumante/buffalo-caprese.jpg",
+  "Carpaccio di Manzo": "images/hotel/spumante/carpaccio-di-manzo.jpg",
+  "Insalata Prosciutto e Arugula": "images/hotel/spumante/insalata-prosciutto-e-arugula.jpg",
+  "Arancini": "images/hotel/spumante/arancini.jpg",
+  "Parmigiana di Melanzane": "images/hotel/spumante/parmigiana-di-melanzane.jpg",
+  "Minestrone Soup": "images/hotel/spumante/minestrone-soup.jpg",
+  "Spinach and Aged Parmesan Cream": "images/hotel/spumante/spinach-and-aged-parmesan-cream.jpg",
+  "Fettuccine Carbonara ai Funghi": "images/hotel/spumante/fettuccine-carbonara-ai-funghi.jpg",
+  "Gnocchi di Patate al Pesto": "images/hotel/spumante/gnocchi-di-patate-al-pesto.jpg",
+  "Tagliatelle alla Bolognese": "images/hotel/spumante/tagliatelle-alla-bolognese.jpg",
+  "Spaghetti Alfredo con Gamberi": "images/hotel/spumante/spaghetti-alfredo-con-gamberi.jpg",
+  "Risotto ai Funghi": "images/hotel/spumante/risotto-ai-funghi.jpg",
+  "Risotto ai Frutti di Mare": "images/hotel/spumante/risotto-ai-frutti-di-mare.jpg",
+  "Salmon Oreganato": "images/hotel/spumante/salmon-oreganato.jpg",
+  "Tagliata di Manzo": "images/hotel/spumante/tagliata-di-manzo.jpg",
+  "Pollo alla Parmigiana": "images/hotel/spumante/pollo-alla-parmigiana.jpg",
+  "Saltimbocca di Maiale al Vino Marsala": "images/hotel/spumante/saltimbocca-di-maiale-al-vino-marsala.jpg",
+  "Lasagna alla Bolognese": "images/hotel/spumante/lasagna-alla-bolognese.jpg",
+  "Tiramisù": "images/hotel/spumante/tiramis.jpg",
+  "Cannoli": "images/hotel/spumante/cannoli.jpg",
+  "Panna Cotta": "images/hotel/spumante/panna-cotta.jpg",
+  "Affogato": "images/hotel/spumante/affogato.jpg"
  }
 };
