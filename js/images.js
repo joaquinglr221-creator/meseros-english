@@ -1931,5 +1931,85 @@ const IMAGES = {
  "non-alcoholic": {
   "src": "images/canva/non-alcoholic.jpg",
   "source": "canva"
+ },
+ "chop up": {
+  "src": "images/canva/chop-up.jpg",
+  "source": "canva"
+ },
+ "cut up": {
+  "src": "images/canva/cut-up.jpg",
+  "source": "canva"
+ },
+ "stir in": {
+  "src": "images/canva/stir-in.jpg",
+  "source": "canva"
+ },
+ "fold in": {
+  "src": "images/canva/fold-in.jpg",
+  "source": "canva"
+ },
+ "heat up": {
+  "src": "images/canva/heat-up.jpg",
+  "source": "canva"
+ },
+ "warm up": {
+  "src": "images/canva/warm-up.jpg",
+  "source": "canva"
+ },
+ "cool down": {
+  "src": "images/canva/cool-down.jpg",
+  "source": "canva"
+ },
+ "boil over": {
+  "src": "images/canva/boil-over.jpg",
+  "source": "canva"
+ },
+ "turn up": {
+  "src": "images/canva/turn-up.jpg",
+  "source": "canva"
+ },
+ "turn down": {
+  "src": "images/canva/turn-down.jpg",
+  "source": "canva"
+ },
+ "turn off": {
+  "src": "images/canva/turn-off.jpg",
+  "source": "canva"
+ },
+ "set aside": {
+  "src": "images/canva/set-aside.jpg",
+  "source": "canva"
+ },
+ "take out": {
+  "src": "images/canva/take-out.jpg",
+  "source": "canva"
+ },
+ "whip up": {
+  "src": "images/canva/whip-up.jpg",
+  "source": "canva"
+ },
+ "trim off": {
+  "src": "images/canva/trim-off.jpg",
+  "source": "canva"
+ },
+ "thaw out": {
+  "src": "images/canva/thaw-out.jpg",
+  "source": "canva"
+ },
+ "top up": {
+  "src": "images/canva/top-up.jpg",
+  "source": "canva"
+ },
+ "dish up": {
+  "src": "images/canva/dish-up.jpg",
+  "source": "canva"
+ },
+ "mix in": {
+  "src": "images/canva/mix-in.jpg",
+  "source": "canva"
+ },
+ "roll out": {
+  "src": "images/canva/roll-out.jpg",
+  "source": "canva"
  }
 };

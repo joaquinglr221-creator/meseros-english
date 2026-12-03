@@ -555,6 +555,31 @@ const VOCAB = [
       { en: "non-alcoholic", es: "sin alcohol", pron: "nan al-ko-já-lik", ex: "Do you have non-alcoholic beer?", exEs: "¿Tienen cerveza sin alcohol?" },
     ],
   },
+  {
+    id: "frasales", title: "Verbos frasales de cocina", icon: "🍳", group: "verbos",
+    words: [
+      { en: "chop up", es: "picar en trozos", pron: "chop ap", ex: "The chef chops up the herbs for the sauce.", exEs: "El chef pica las hierbas para la salsa." },
+      { en: "cut up", es: "cortar en pedazos", pron: "kat ap", ex: "Would you like me to cut up the steak for your son?", exEs: "¿Gusta que le corte la carne a su hijo?" },
+      { en: "mix in", es: "incorporar (mezclando)", pron: "miks in", ex: "Mix in the cheese at the end.", exEs: "Incorpora el queso al final." },
+      { en: "stir in", es: "añadir revolviendo", pron: "ster in", ex: "The cream is stirred in at the end.", exEs: "La crema se añade revolviendo al final." },
+      { en: "fold in", es: "incorporar con suavidad", pron: "fould in", ex: "The egg whites are folded in to make the mousse light.", exEs: "Las claras se incorporan con suavidad para que la mousse quede ligera." },
+      { en: "heat up", es: "calentar", pron: "jit ap", ex: "I'll ask the kitchen to heat up your soup.", exEs: "Le pido a la cocina que le caliente su sopa." },
+      { en: "warm up", es: "entibiar", pron: "uorm ap", ex: "We warm up the bread before serving it.", exEs: "Calentamos un poco el pan antes de servirlo." },
+      { en: "cool down", es: "enfriar", pron: "kul dáun", ex: "Let the dessert cool down for a few minutes.", exEs: "Deje que el postre se enfríe unos minutos." },
+      { en: "boil over", es: "derramarse al hervir", pron: "bóil óu-ver", ex: "Watch the milk so it doesn't boil over.", exEs: "Cuida la leche para que no se derrame al hervir." },
+      { en: "turn up", es: "subir (el fuego)", pron: "tern ap", ex: "Turn up the heat to sear the meat.", exEs: "Sube el fuego para sellar la carne." },
+      { en: "turn down", es: "bajar (el fuego)", pron: "tern dáun", ex: "Turn down the heat and let it simmer.", exEs: "Baja el fuego y deja que se cueza lento." },
+      { en: "turn off", es: "apagar", pron: "tern of", ex: "Turn off the oven when the bread is ready.", exEs: "Apaga el horno cuando el pan esté listo." },
+      { en: "set aside", es: "apartar", pron: "set a-sáid", ex: "Cook the onions and set aside the pan.", exEs: "Cocina la cebolla y aparta el sartén." },
+      { en: "take out", es: "sacar", pron: "téik áut", ex: "Take out the cake when it's golden.", exEs: "Saca el pastel cuando esté dorado." },
+      { en: "roll out", es: "extender (con rodillo)", pron: "róul áut", ex: "The pasta dough is rolled out by hand.", exEs: "La masa de la pasta se extiende a mano." },
+      { en: "whip up", es: "preparar rápido", pron: "uíp ap", ex: "The chef can whip up a vegetarian dish for you.", exEs: "El chef le puede preparar rápido un platillo vegetariano." },
+      { en: "trim off", es: "recortar (la grasa)", pron: "trim of", ex: "We trim off the fat before grilling the steak.", exEs: "Le recortamos la grasa al corte antes de asarlo." },
+      { en: "thaw out", es: "descongelar", pron: "zo áut", ex: "The fish is thawed out in the fridge.", exEs: "El pescado se descongela en el refrigerador." },
+      { en: "top up", es: "rellenar (la copa)", pron: "top ap", ex: "May I top up your wine?", exEs: "¿Le sirvo más vino?" },
+      { en: "dish up", es: "servir (en el plato)", pron: "dish ap", ex: "The kitchen is dishing up your main course now.", exEs: "La cocina está sirviendo su plato fuerte." },
+    ],
+  },
 ];
 
 const PHRASES = [

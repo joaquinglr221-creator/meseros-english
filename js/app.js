@@ -155,6 +155,7 @@ VOCAB.forEach((c) => (POOLS[c.id] = { label: `${c.icon} ${c.title}`, items: c.wo
 const VOCAB_GROUPS = [
   { id: "servicio", title: "Servicio" },
   { id: "alimentos", title: "Alimentos y bebidas" },
+  { id: "verbos", title: "Verbos culinarios" },
 ];
 const vocabGroup = (id) => VOCAB.filter((c) => (c.group || "servicio") === id);
 
@@ -222,7 +223,7 @@ function viewHome() {
 
     <nav class="rest-grid home-grid">
       ${[
-        ["#/vocab", "vocab", "Vocabulario", "Servicio, alimentos y bebidas"],
+        ["#/vocab", "vocab", "Vocabulario", "Servicio, alimentos, bebidas y verbos"],
         ["#/frases", "frases", "Frases de servicio", "Por etapa del servicio"],
         ["#/menu", "menu", "Menús", "Restaurantes del hotel"],
         ["#/vinos", "vinos", "Carta de vinos", "Uva, maridaje y venta"],
@@ -300,12 +301,22 @@ function highlight(sentence, word) {
   const LINKING = /^(con|para|por|sin|del|las|los|the|and|with|for)$/i;
   const words = [...terms, ...terms.flatMap((t) => t.split(/\s+/).filter((x) => x.length >= 3 && !LINKING.test(x)))];
   const tries = [...words, ...words.filter((t) => t.length >= 4 && /s$/i.test(t)).map((t) => t.slice(0, -1))];
-  for (const t of tries) {
-    const stem = t
+  // Terminaciones: chops, chopped, chopping, diced, fries/fried…
+  const END = "(?:s|es|d|\\p{L}?ed|\\p{L}?ing)?";
+  const forma = (x) =>
+    x
       .replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
       .replace(/y$/i, "(?:y|ie)")
       .replace(/o$/i, "(?:o|a)"); // salado → salada, asado → asadas
-    const m = sentence.match(new RegExp(`(^|[^\\p{L}])(${stem}(?:s|es|ed|d)?)(?=[^\\p{L}]|$)`, "iu"));
+  const patterns = tries.flatMap((t) => {
+    const p = [`${forma(t)}${END}`];
+    const partes = t.split(/\s+/);
+    // Verbos frasales: la terminación va en el verbo (chop up → chops up, chopped up)
+    if (partes.length > 1) p.push(`${forma(partes[0])}${END}\\s+${partes.slice(1).map(forma).join("\\s+")}`);
+    return p;
+  });
+  for (const stem of patterns) {
+    const m = sentence.match(new RegExp(`(^|[^\\p{L}])(${stem})(?=[^\\p{L}]|$)`, "iu"));
     if (m) {
       const i = m.index + m[1].length;
       return `${esc(sentence.slice(0, i))}<mark>${esc(m[2])}</mark>${esc(sentence.slice(i + m[2].length))}`;
