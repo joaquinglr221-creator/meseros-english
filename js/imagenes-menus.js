@@ -223,5 +223,28 @@ const MENU_IMAGES = {
   "Apple Pie with Vanilla Ice Cream": "images/hotel/strip-grill/apple-pie-with-vanilla-ice-cream.jpg",
   "New York Cheesecake": "images/hotel/strip-grill/new-york-cheesecake.jpg",
   "Devil's Cake": "images/hotel/strip-grill/devil-s-cake.jpg"
+ },
+ "picante": {
+  "Shrimp Aguachile": "images/hotel/picante/shrimp-aguachile.jpg",
+  "House Salad": "images/hotel/picante/house-salad.jpg",
+  "Pork Belly Salpicón": "images/hotel/picante/pork-belly-salpic-n.jpg",
+  "Beef or Chicken Nachos": "images/hotel/picante/beef-or-chicken-nachos.jpg",
+  "Tacos al Pastor (2 pcs)": "images/hotel/picante/tacos-al-pastor-2-pcs.jpg",
+  "New York Chicharrón Tacos (2 pcs)": "images/hotel/picante/new-york-chicharr-n-tacos-2-pcs.jpg",
+  "Yucatecan Salbutes (2 pcs)": "images/hotel/picante/yucatecan-salbutes-2-pcs.jpg",
+  "Melted Cheese (Queso Fundido)": "images/hotel/picante/melted-cheese-queso-fundido.jpg",
+  "Tortilla Soup": "images/hotel/picante/tortilla-soup.jpg",
+  "Caldo Xóchitl": "images/hotel/picante/caldo-x-chitl.jpg",
+  "Beef Quesabirria": "images/hotel/picante/beef-quesabirria.jpg",
+  "Mixed Fajitas (Beef & Chicken)": "images/hotel/picante/mixed-fajitas-beef-chicken.jpg",
+  "Divorced Potosina Enchiladas": "images/hotel/picante/divorced-potosina-enchiladas.jpg",
+  "Grilled Steak Huarache": "images/hotel/picante/grilled-steak-huarache.jpg",
+  "Fish \"al Mojo de Ajo\" in Hoja Santa": "images/hotel/picante/fish-al-mojo-de-ajo-in-hoja-santa.jpg",
+  "Shrimp Flautas": "images/hotel/picante/shrimp-flautas.jpg",
+  "Al Pastor Burrito": "images/hotel/picante/al-pastor-burrito.jpg",
+  "Cheesecake": "images/hotel/picante/cheesecake.jpg",
+  "Tres Leches Cake": "images/hotel/picante/tres-leches-cake.jpg",
+  "Sweet Potato Dessert": "images/hotel/picante/sweet-potato-dessert.jpg",
+  "Churros Mexicanos": "images/hotel/picante/churros-mexicanos.jpg"
  }
 };
