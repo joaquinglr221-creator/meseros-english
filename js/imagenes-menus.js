@@ -201,5 +201,27 @@ const MENU_IMAGES = {
   "Cannoli": "images/hotel/spumante/cannoli.jpg",
   "Panna Cotta": "images/hotel/spumante/panna-cotta.jpg",
   "Affogato": "images/hotel/spumante/affogato.jpg"
+ },
+ "strip-grill": {
+  "Beet Salad": "images/hotel/strip-grill/beet-salad.jpg",
+  "Caesar Salad with Chicken or Shrimp": "images/hotel/strip-grill/caesar-salad-with-chicken-or-shrimp.jpg",
+  "Beef Empanadas": "images/hotel/strip-grill/beef-empanadas.jpg",
+  "Crispy Calamari Rings": "images/hotel/strip-grill/crispy-calamari-rings.jpg",
+  "Potato & Carrot Cream": "images/hotel/strip-grill/potato-carrot-cream.jpg",
+  "Beef Consommé": "images/hotel/strip-grill/beef-consomm.jpg",
+  "Rib Eye Tacos": "images/hotel/strip-grill/rib-eye-tacos.jpg",
+  "Rib Eye Steak": "images/hotel/strip-grill/rib-eye-steak.jpg",
+  "New York Steak": "images/hotel/strip-grill/new-york-steak.jpg",
+  "Flank Steak": "images/hotel/strip-grill/flank-steak.jpg",
+  "BBQ Ribs": "images/hotel/strip-grill/bbq-ribs.jpg",
+  "Grilled Chicken": "images/hotel/strip-grill/grilled-chicken.jpg",
+  "Blackened Tuna Medallion": "images/hotel/strip-grill/blackened-tuna-medallion.jpg",
+  "Choose your sauce": "images/hotel/strip-grill/choose-your-sauce.jpg",
+  "Arugula Salad": "images/hotel/strip-grill/arugula-salad.jpg",
+  "Tacos al Pastor": "images/hotel/strip-grill/tacos-al-pastor.jpg",
+  "Roasted Pea Protein Steak & Portobello Steak": "images/hotel/strip-grill/roasted-pea-protein-steak-portobello-steak.jpg",
+  "Apple Pie with Vanilla Ice Cream": "images/hotel/strip-grill/apple-pie-with-vanilla-ice-cream.jpg",
+  "New York Cheesecake": "images/hotel/strip-grill/new-york-cheesecake.jpg",
+  "Devil's Cake": "images/hotel/strip-grill/devil-s-cake.jpg"
  }
 };
