@@ -947,16 +947,16 @@ const HOTEL_DATA = {
          "descEs": "Tocino, Pollo frito, Plátano frito, Quesadillas (1 día res, 1 día pollo), Enchiladas de huevo, queso cheddar"
         },
         {
-         "name": "Chafing Dish A3",
-         "desc": "Molletes (chicken, beef, chorizo, or pork), Breakfast sausage, Refried beans, Potato mille-feuille, Cochinita pibil",
-         "nameEs": "Baño A3",
-         "descEs": "Molletes de (pollo, res, chorizo, cerdo), Salchicha desayuno, Frijoles refritos, Mil hojas de papa, Cochinita pibil"
-        },
-        {
          "name": "Chafing Dish A2",
          "desc": "Roasted tomato wedges, Glazed ham, Tostadas (beef tinga, chicken tinga), Breaded panela cheese",
          "nameEs": "Baño A2",
          "descEs": "Gajos de tomate, Jamón glaseado, Tostadas (tinga de res, tinga de pollo), Queso panela empanizado"
+        },
+        {
+         "name": "Chafing Dish A3",
+         "desc": "Molletes (chicken, beef, chorizo, or pork), Breakfast sausage, Refried beans, Potato mille-feuille, Cochinita pibil",
+         "nameEs": "Baño A3",
+         "descEs": "Molletes de (pollo, res, chorizo, cerdo), Salchicha desayuno, Frijoles refritos, Mil hojas de papa, Cochinita pibil"
         },
         {
          "name": "Chafing Dish A4",
@@ -979,16 +979,16 @@ const HOTEL_DATA = {
          "descEs": "Salchichas buffet, Chícharos guisados con cubos de jamón, Tomate asado, Mortadela enharinada frita, Queso frito"
         },
         {
-         "name": "Chafing Dish A3",
-         "desc": "Bacon, Refried beans, Meatballs in tomato sauce, Potato wedges, Cinnamon-baked pineapple",
-         "nameEs": "Baño A3",
-         "descEs": "Tocino, Frijoles refritos, Albóndigas con tomate, Papa gajo, Piña horneada a la canela"
-        },
-        {
          "name": "Chafing Dish A2",
          "desc": "Hash browns, Diced ham with maple syrup, Skirt steak (\"arrachera\"), Bell peppers",
          "nameEs": "Baño A2",
          "descEs": "Papas hash brown, Cubos de jamón con maple, Arrachera, Pimientos"
+        },
+        {
+         "name": "Chafing Dish A3",
+         "desc": "Bacon, Refried beans, Meatballs in tomato sauce, Potato wedges, Cinnamon-baked pineapple",
+         "nameEs": "Baño A3",
+         "descEs": "Tocino, Frijoles refritos, Albóndigas con tomate, Papa gajo, Piña horneada a la canela"
         },
         {
          "name": "Chafing Dish A4",
